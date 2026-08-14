@@ -1,0 +1,5 @@
+run = "bash setup_and_run.sh"
+entrypoint = "backend/main.py"
+
+[env]
+PYTHONUNBUFFERED = "1"
